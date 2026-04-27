@@ -8,3 +8,12 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Data files
+sources/*.txt
+sources/*.dat
+*.csv
+
+# Output files
+*.xlsx
+src/*.xlsx
